@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avadhutresidencyakkalkot.com/sitemap.xml
